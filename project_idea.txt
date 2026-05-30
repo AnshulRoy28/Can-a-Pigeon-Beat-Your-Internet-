@@ -1,0 +1,188 @@
+Project: "Can a Pigeon Beat Your Internet?"
+
+Users select:
+
+Source location
+Destination location
+File size
+
+The app then simulates how long it would take to transfer the data using different methods.
+
+Core Idea
+
+Input:
+
+Mumbai → Delhi
+File size: 100 GB
+
+Output:
+
+Method	Transfer Time
+Winston the Pigeon (2009)	2h 15m
+South African ADSL (2009)	55h
+4G LTE	3h
+Home Fiber (100 Mbps)	2h 13m
+Gigabit Fiber	13m
+Hard Drive by Airplane	5h
+
+Then animate all the methods racing toward the destination.
+
+MVP (Weekend Build)
+Inputs
+Start city
+End city
+File size
+Methods
+Winston Pigeon
+South African ADSL 2009
+Modern 4G
+Modern Fiber 100 Mbps
+Gigabit Fiber
+Simulation Engine
+
+For each method:
+
+time = file_size / bandwidth
+
+For pigeon:
+
+time = travel_time + upload_time
+
+Example:
+
+Mumbai → Delhi
+
+Distance:
+
+1400 km
+
+Pigeon speed:
+
+80 km/h
+
+Travel:
+
+17.5 hours
+
+Plus upload time.
+
+Fun UI
+
+Map:
+
+7
+
+Show:
+
+Pigeon icon
+WiFi icon
+Fiber icon
+
+Moving along the route.
+
+Users watch them race.
+
+Interesting Stats
+
+While running:
+
+"Pigeon currently carrying 1 TB"
+
+"ADSL currently transmitted 32 MB"
+
+"Fiber currently transmitted 480 GB"
+
+Educational Section
+
+Explain:
+
+Latency
+
+Time before first bit arrives.
+
+Bandwidth
+
+How much data arrives per second.
+
+You can demonstrate why pigeons lose for:
+
+1 KB text message
+
+but win for:
+
+50 TB backup
+Version 2
+
+Add more methods:
+
+USB shipped by courier
+Motorcycle courier
+Airplane with SSD
+Starlink
+5G
+Dial-up modem
+Telegraph (for tiny messages)
+Carrier pigeon
+
+Now users can compare history.
+
+Version 3 (Very Cool)
+
+Create a "Data Olympics."
+
+Choose:
+
+100 MB
+10 GB
+1 TB
+100 TB
+
+Race all methods.
+
+Example:
+
+100 MB
+
+Winner:
+Gigabit Fiber
+
+100 TB
+
+Winner:
+Airplane carrying SSDs
+
+People will immediately understand why cloud companies still physically ship drives.
+
+Tech Stack
+
+Since you're already comfortable with Python:
+
+Frontend:
+
+React
+Tailwind
+Leaflet or Mapbox
+
+Backend:
+
+FastAPI
+
+Data:
+
+JSON file containing transfer methods
+
+No database needed initially.
+
+Why this project is strong
+
+Most student networking projects are:
+
+Chat apps
+Packet sniffers
+Speed tests
+
+This one tells a story.
+
+When someone opens your portfolio and sees:
+
+"Can a pigeon beat your internet?"
